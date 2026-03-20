@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="送领导升迁祝福 H5 原型页，适合纪念、致谢与二维码传播。"
+    />
+    <title>送领导升迁祝福 H5</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="content.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="hero reveal">
+        <div class="hero-copy">
+          <p class="eyebrow" id="cover-kicker"></p>
+          <h1 class="display-title" id="cover-title"></h1>
+          <p class="hero-name" id="leader-name"></p>
+          <p class="hero-promotion" id="promotion-title"></p>
+          <p class="hero-subtitle" id="cover-subtitle"></p>
+          <div class="hero-meta">
+            <span id="team-signature"></span>
+            <span class="meta-divider"></span>
+            <span id="publish-date"></span>
+          </div>
+        </div>
+        <div class="hero-visual surface">
+          <p class="visual-label">封面主视觉</p>
+          <div id="cover-asset" class="asset-frame asset-frame-cover"></div>
+          <p class="visual-note" id="cover-asset-note"></p>
+        </div>
+      </header>
+
+      <main>
+        <section class="section reveal">
+          <div class="section-heading">
+            <p class="section-kicker">Leadership Keywords</p>
+            <h2>关键词与风格锚点</h2>
+            <p>
+              用简洁有力的标签定住人物气质，便于后续在 MAKA
+              或人人秀中快速替换文案与配图。
+            </p>
+          </div>
+          <div class="keyword-grid" id="keywords-grid"></div>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-heading">
+            <p class="section-kicker">Milestones</p>
+            <h2>时间轴回顾</h2>
+            <p>每个节点只保留年份、阶段标题、简述与一张配图占位，适合模板平台一页一页铺排。</p>
+          </div>
+          <div class="timeline-list" id="timeline-list"></div>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-heading">
+            <p class="section-kicker">Letter</p>
+            <h2>团队致谢信</h2>
+            <p>正文控制在 300-500 字以内，保持正式、克制与纪念感。</p>
+          </div>
+          <article class="letter-card surface">
+            <div class="letter-cap"></div>
+            <p class="letter-title" id="letter-title"></p>
+            <p class="letter-salutation" id="letter-salutation"></p>
+            <div class="letter-body" id="letter-body"></div>
+            <p class="letter-closing" id="letter-closing"></p>
+            <p class="letter-signature" id="letter-signature"></p>
+          </article>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-heading">
+            <p class="section-kicker">Signatures</p>
+            <h2>团队签名墙</h2>
+            <p>默认采用文字签名墙，不强制头像；即便人数较多，也能维持整体秩序与留白感。</p>
+          </div>
+          <div class="signature-grid" id="signature-grid"></div>
+        </section>
+
+        <section class="section section-closing reveal">
+          <div class="closing-copy surface">
+            <p class="section-kicker">Best Wishes</p>
+            <h2 id="closing-headline"></h2>
+            <p class="closing-message" id="closing-message"></p>
+            <p class="closing-footer" id="closing-footer"></p>
+          </div>
+          <div class="closing-qr surface">
+            <p class="visual-label">二维码占位</p>
+            <div id="qr-asset" class="asset-frame asset-frame-qr"></div>
+            <p class="visual-note" id="qr-caption"></p>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
